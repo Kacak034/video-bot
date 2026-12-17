@@ -37,48 +37,112 @@ jobs:
           FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
           FALLBACK_SERIES = {
-              "series_title": "Bozkirin Gozleri",
+              "series_title": "Bozkırın Gözleri",
               "episodes": [
                   {
                       "part": 1,
-                      "title": "Kizil Kurtun Uyanisi",
+                      "title": "Kızıl Kurtun Uyanışı",
                       "scenes": [
-                          {"tag": "BOLUM 1 / 3", "text": "Gokturk bozkirinda gece cokunce taslar bile konusur!", "mood": "serious", "prop": "none", "sfx": "whoosh"},
-                          {"tag": "YASAK SUNAK", "text": "Genc izci Alpagu, gizli vadide yanmayan feneri buldu!", "mood": "determined", "prop": "fire_on", "sfx": "fire_pop"},
-                          {"tag": "MAVI ISIK", "text": "Fener mavi isik sacinca karlarin altindan biri kalkti!", "mood": "shock", "prop": "blue_fire", "sfx": "hit"},
-                          {"tag": "BOLUM 2'DE", "text": "Sence Alpagu geri kacsin mi, yoksa kapiyi acsin mi? Yaz!", "mood": "talk", "prop": "sword", "sfx": "whoosh"},
+                          {
+                              "tag": "BÖLÜM 1 / 3",
+                              "text": "Göktürk bozkırında gece çöktüğünde rüzgâr eski yeminleri taşır. Demirci Alpagu, kimsenin girmediği vadide tek başına yola çıktı.",
+                              "mood": "serious",
+                              "prop": "none",
+                              "sfx": "whoosh",
+                          },
+                          {
+                              "tag": "YASAK SUNAK",
+                              "text": "Karların ortasında sönmeyen bir ateş gördü. Kırık kılıcını alevlere tuttuğu an demir sessizce titremeye başladı.",
+                              "mood": "determined",
+                              "prop": "fire_on",
+                              "sfx": "fire_pop",
+                          },
+                          {
+                              "tag": "MAVİ ALEV",
+                              "text": "Alevler bir anda maviye döndü ve sisin içinden demir maskeli bir gölge yükseldi. Gözleri karanlıkta parlıyordu.",
+                              "mood": "shock",
+                              "prop": "blue_fire",
+                              "sfx": "hit",
+                          },
+                          {
+                              "tag": "2. BÖLÜMDE NE OLACAK?",
+                              "text": "Sence Alpagu geri çekilmeli mi, yoksa kılıcını çekip meydan mı okumalı? Cevabını hemen yorumlara yaz!",
+                              "mood": "talk",
+                              "prop": "sword",
+                              "sfx": "whoosh",
+                          },
                       ],
                   },
                   {
                       "part": 2,
-                      "title": "Demir Kapinin Sifresi",
+                      "title": "Demir Kapının Sırrı",
                       "scenes": [
-                          {"tag": "BOLUM 2 / 3", "text": "Mavi isigin ardindaki muhafiz tek bir soru sordu!", "mood": "serious", "prop": "blue_fire", "sfx": "whoosh"},
-                          {"tag": "KADIM SINAV", "text": "Korkunu birakirsan gecersin, yalan soylersen yanarsin!", "mood": "determined", "prop": "fire_on", "sfx": "fire_pop"},
-                          {"tag": "KILIC PARLADI", "text": "Alpagu gercegi soyleyince kapida gizli bir yol acildi!", "mood": "shock", "prop": "sword", "sfx": "hit"},
-                          {"tag": "SON BOLUM 3'TE", "text": "Icerideki hazine mi daha tehlikeli, yoksa pesindeki mi?", "mood": "talk", "prop": "none", "sfx": "whoosh"},
+                          {
+                              "tag": "BÖLÜM 2 / 3",
+                              "text": "Mavi alevin ardındaki muhafız bozkırın kadim dilinde tek bir soru sordu. Vadideki yankı tüm kayaları sarstı.",
+                              "mood": "serious",
+                              "prop": "blue_fire",
+                              "sfx": "whoosh",
+                          },
+                          {
+                              "tag": "KADİM SINAV",
+                              "text": "Korkunu saklarsan kapı açılır, yüreğinde şüphe varsa ateş seni yutar. Alpagu geri adım atmadan önüne baktı.",
+                              "mood": "determined",
+                              "prop": "fire_on",
+                              "sfx": "fire_pop",
+                          },
+                          {
+                              "tag": "KILIÇ PARLADI",
+                              "text": "Alpagu gerçeği haykırınca kırık kılıç mavi bir ışıkla birleşti. Kayaların arasında gizli bir geçit açıldı.",
+                              "mood": "shock",
+                              "prop": "sword",
+                              "sfx": "hit",
+                          },
+                          {
+                              "tag": "3. BÖLÜMDE NE OLACAK?",
+                              "text": "Geçidin ardındaki sır obayı kurtaracak mı, yoksa daha büyük bir felaketi mi çağıracak? Yorumlarda tahminini yaz!",
+                              "mood": "talk",
+                              "prop": "none",
+                              "sfx": "whoosh",
+                          },
                       ],
                   },
                   {
                       "part": 3,
-                      "title": "Bozkirin Yeni Muhafizi",
+                      "title": "Bozkırın Yeni Muhafızı",
                       "scenes": [
-                          {"tag": "BOLUM 3 / 3", "text": "Kapi kapandi ama Alpagu artik eski Alpagu degildi!", "mood": "determined", "prop": "sword", "sfx": "whoosh"},
-                          {"tag": "ATLI SURUSU", "text": "Sabah olurken obaya karanlik atli surusu yaklasti!", "mood": "shock", "prop": "fire_on", "sfx": "fire_pop"},
-                          {"tag": "SON DARBE", "text": "Alpagu mavi alevi kilicina cekip ilk adimi atti!", "mood": "determined", "prop": "blue_fire", "sfx": "hit"},
-                          {"tag": "YENI SERI YARIN", "text": "Sence obayi kurtarabildi mi? Yorumlara yaz, takipte kal!", "mood": "talk", "prop": "sword", "sfx": "whoosh"},
+                          {
+                              "tag": "BÖLÜM 3 / 3",
+                              "text": "Kadim geçitten çıkan Alpagu artık eski izci değildi. Kılıcındaki mavi parıltı bozkırın kaderini değiştirmişti.",
+                              "mood": "determined",
+                              "prop": "sword",
+                              "sfx": "whoosh",
+                          },
+                          {
+                              "tag": "ATLI SÜRÜSÜ",
+                              "text": "Tan yeri ağarırken obanın çevresinde karanlık bir atlı sürüsü belirdi. Ateşler yükseldi, davullar çalmaya başladı.",
+                              "mood": "shock",
+                              "prop": "fire_on",
+                              "sfx": "fire_pop",
+                          },
+                          {
+                              "tag": "SON DARBE",
+                              "text": "Alpagu mavi alevi kılıcına toplayıp ilk hamleyi yaptı. Bozkırda yankılanan darbe tüm düşman safını sarstı.",
+                              "mood": "determined",
+                              "prop": "blue_fire",
+                              "sfx": "hit",
+                          },
+                          {
+                              "tag": "YARIN YENİ SERİ",
+                              "text": "Sence Alpagu obayı sonuna kadar koruyabildi mi? Yorumlara yaz, yeni Göktürk efsanesi için takipte kal!",
+                              "mood": "talk",
+                              "prop": "sword",
+                              "sfx": "whoosh",
+                          },
                       ],
                   },
               ],
           }
-
-          def ascii_tr(s):
-              table = str.maketrans({
-                  "ç": "c", "Ç": "C", "ğ": "g", "Ğ": "G",
-                  "ı": "i", "İ": "I", "ö": "o", "Ö": "O",
-                  "ş": "s", "Ş": "S", "ü": "u", "Ü": "U",
-              })
-              return s.translate(table)
 
           def generate_series_with_gemini():
               api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -86,10 +150,11 @@ jobs:
                   return FALLBACK_SERIES
 
               prompt = (
-                  "Turkce olarak, ders icerigi olmayan, tamamen kurgu ve mitolojik Gokturk temali, "
-                  "izleyiciyi meraklandiran ve yorum/takip ceken 3 bolumluk bir video serisi yaz. "
-                  "Her bolumde 4 kisa sahne olsun. Her sahne maksimum 11 kelime olsun. "
-                  "Sadece gecerli JSON dondur, baska hicbir yazi yazma. "
+                  "Türkçe olarak, ders içeriği olmayan, tamamen kurgu ve mitolojik Göktürk temalı, "
+                  "izleyiciyi meraklandıran ve yorum/takip çeken 3 bölümlük bir video serisi yaz. "
+                  "Her bölümde 4 sahne olsun. Her sahnenin 'text' alanı 2 kısa cümleden oluşsun ve toplam 22-30 kelime olsun "
+                  "ki video her bölümde yaklaşık 25-35 saniye sürsün. Doğru Türkçe imla ve noktalama kullan. "
+                  "Sadece geçerli JSON döndür, başka hiçbir yazı yazma. "
                   "Format: {\"series_title\":\"...\",\"episodes\":[{\"part\":1,\"title\":\"...\",\"scenes\":[{\"tag\":\"...\",\"text\":\"...\",\"mood\":\"serious|determined|shock|talk\",\"prop\":\"none|fire_on|blue_fire|sword\",\"sfx\":\"whoosh|fire_pop|hit\"}]}]}"
               )
               url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
@@ -105,11 +170,11 @@ jobs:
                   if isinstance(data.get("episodes"), list) and len(data["episodes"]) == 3:
                       return data
               except Exception as e:
-                  print("Gemini yedek moda gecti:", e)
+                  print("Gemini yedek moda geçti:", e)
               return FALLBACK_SERIES
 
           async def make_audio(path, text):
-              comm = edge_tts.Communicate(text, voice="tr-TR-AhmetNeural", rate="+10%", pitch="-2Hz")
+              comm = edge_tts.Communicate(text, voice="tr-TR-AhmetNeural", rate="+6%", pitch="-2Hz")
               await comm.save(path)
 
           def get_duration(path):
@@ -247,7 +312,7 @@ jobs:
               os.makedirs(frames_dir, exist_ok=True)
 
               font_tag = ImageFont.truetype(FONT_BOLD, 48)
-              font_sub = ImageFont.truetype(FONT_BOLD, 56)
+              font_sub = ImageFont.truetype(FONT_BOLD, 50)
               font_small = ImageFont.truetype(FONT_REG, 34)
 
               scenes = ep.get("scenes", [])[:4]
@@ -255,10 +320,10 @@ jobs:
               durations = []
 
               for i, sc in enumerate(scenes):
-                  txt = ascii_tr(str(sc.get("text", "")))
+                  txt = str(sc.get("text", "")).strip()
                   af = os.path.join(work_dir, f"s_{i}.mp3")
                   await make_audio(af, txt)
-                  dur = get_duration(af) + 0.18
+                  dur = get_duration(af) + 0.22
                   durations.append(dur)
 
                   sfx_kind = str(sc.get("sfx", "whoosh"))
@@ -290,8 +355,8 @@ jobs:
               frame_idx = 0
               for i, (sc, dur) in enumerate(zip(scenes, durations)):
                   bg, accent = PALETTES[i % len(PALETTES)]
-                  tag = ascii_tr(str(sc.get("tag", f"BOLUM {part} / 3")))
-                  text = ascii_tr(str(sc.get("text", "")))
+                  tag = str(sc.get("tag", f"BÖLÜM {part} / 3")).strip()
+                  text = str(sc.get("text", "")).strip()
                   mood = str(sc.get("mood", "talk"))
                   prop = str(sc.get("prop", "none"))
                   pan_x = [-45, 50, 0, -30][i % 4]
@@ -312,7 +377,7 @@ jobs:
                       draw.rounded_rectangle([tx, 165, tx + tag_w, 260], radius=28, fill=accent)
                       draw.text((tx + 45, 185), tag, font=font_tag, fill=(20, 20, 25))
 
-                      note = f"Kurgu Hikaye • {ascii_tr(series_title)}"
+                      note = f"Kurgu Hikâye • {series_title}"
                       nw = draw.textlength(note, font=font_small)
                       draw.text(((W - nw) // 2, 285), note, font=font_small, fill=(195, 200, 215))
 
@@ -322,12 +387,12 @@ jobs:
                       draw_prop(draw, prop, t, accent)
 
                       lines = wrap_text(draw, text, font_sub, W - 140)
-                      box_h = len(lines) * 74 + 54
-                      by = 1430
+                      box_h = len(lines) * 66 + 52
+                      by = max(1260, 1720 - box_h)
                       draw.rounded_rectangle([55, by, W - 55, by + box_h], radius=32, fill=(12, 14, 22), outline=accent, width=5)
                       for li, line in enumerate(lines):
                           lw = draw.textlength(line, font=font_sub)
-                          draw.text(((W - lw) // 2, by + 26 + li * 74), line, font=font_sub, fill=(248, 248, 252))
+                          draw.text(((W - lw) // 2, by + 26 + li * 66), line, font=font_sub, fill=(248, 248, 252))
 
                       img.save(os.path.join(frames_dir, f"f_{frame_idx:05d}.png"))
                       frame_idx += 1
@@ -341,13 +406,13 @@ jobs:
                   "-c:a", "aac", "-shortest",
                   out_name
               ], check=True)
-              print("URETILDI:", out_name)
+              print("ÜRETİLDİ:", out_name)
 
           async def main():
               series = generate_series_with_gemini()
               with open("series_meta.json", "w", encoding="utf-8") as f:
                   json.dump(series, f, ensure_ascii=False, indent=2)
-              title = series.get("series_title", "Bozkir Efsanesi")
+              title = series.get("series_title", "Bozkır Efsanesi")
               for ep in series.get("episodes", [])[:3]:
                   await render_episode(ep, title)
 
