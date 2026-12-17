@@ -47,7 +47,7 @@ jobs:
                               "tag": "BÖLÜM 1 / 3",
                               "text": "Göktürk bozkırında gece çöktüğünde rüzgâr eski yeminleri taşır. Demirci Alpagu, kimsenin girmediği vadide tek başına yola çıktı.",
                               "mood": "serious",
-                              "prop": "none",
+                              "prop": "lantern",
                               "sfx": "whoosh",
                           },
                           {
@@ -58,15 +58,15 @@ jobs:
                               "sfx": "fire_pop",
                           },
                           {
-                              "tag": "MAVİ ALEV",
-                              "text": "Alevler bir anda maviye döndü ve sisin içinden demir maskeli bir gölge yükseldi. Gözleri karanlıkta parlıyordu.",
+                              "tag": "GEÇİT AÇILDI",
+                              "text": "Alevler bir anda maviye döndü ve kayaların arasında parlayan bir geçit açıldı. İçeriden demir maskeli bir gölge belirdi.",
                               "mood": "shock",
-                              "prop": "blue_fire",
+                              "prop": "portal",
                               "sfx": "hit",
                           },
                           {
                               "tag": "2. BÖLÜMDE NE OLACAK?",
-                              "text": "Sence Alpagu geri çekilmeli mi, yoksa kılıcını çekip meydan mı okumalı? Cevabını hemen yorumlara yaz!",
+                              "text": "Sence Alpagu geçitten içeri girsin mi, yoksa kılıcını çekip beklesin mi? Cevabını hemen yorumlara yaz!",
                               "mood": "talk",
                               "prop": "sword",
                               "sfx": "whoosh",
@@ -79,21 +79,21 @@ jobs:
                       "scenes": [
                           {
                               "tag": "BÖLÜM 2 / 3",
-                              "text": "Mavi alevin ardındaki muhafız bozkırın kadim dilinde tek bir soru sordu. Vadideki yankı tüm kayaları sarstı.",
+                              "text": "Geçidin ardındaki muhafız bozkırın kadim dilinde tek bir soru sordu. Vadideki yankı tüm kayaları sarstı.",
                               "mood": "serious",
-                              "prop": "blue_fire",
+                              "prop": "portal",
                               "sfx": "whoosh",
                           },
                           {
                               "tag": "KADİM SINAV",
-                              "text": "Korkunu saklarsan kapı açılır, yüreğinde şüphe varsa ateş seni yutar. Alpagu geri adım atmadan önüne baktı.",
+                              "text": "Korkunu saklarsan yol açılır, yüreğinde şüphe varsa ateş seni yutar. Alpagu geri adım atmadan önüne baktı.",
                               "mood": "determined",
                               "prop": "fire_on",
                               "sfx": "fire_pop",
                           },
                           {
                               "tag": "KILIÇ PARLADI",
-                              "text": "Alpagu gerçeği haykırınca kırık kılıç mavi bir ışıkla birleşti. Kayaların arasında gizli bir geçit açıldı.",
+                              "text": "Alpagu gerçeği haykırınca kırık kılıç mavi bir ışıkla birleşti. Geçidin halkaları hızla dönmeye başladı.",
                               "mood": "shock",
                               "prop": "sword",
                               "sfx": "hit",
@@ -102,7 +102,7 @@ jobs:
                               "tag": "3. BÖLÜMDE NE OLACAK?",
                               "text": "Geçidin ardındaki sır obayı kurtaracak mı, yoksa daha büyük bir felaketi mi çağıracak? Yorumlarda tahminini yaz!",
                               "mood": "talk",
-                              "prop": "none",
+                              "prop": "lantern",
                               "sfx": "whoosh",
                           },
                       ],
@@ -113,21 +113,21 @@ jobs:
                       "scenes": [
                           {
                               "tag": "BÖLÜM 3 / 3",
-                              "text": "Kadim geçitten çıkan Alpagu artık eski izci değildi. Kılıcındaki mavi parıltı bozkırın kaderini değiştirmişti.",
+                              "text": "Kadim geçitten çıkan Alpagu artık eski izci değildi. Kılıcındaki parıltı bozkırın kaderini değiştirmişti.",
                               "mood": "determined",
                               "prop": "sword",
                               "sfx": "whoosh",
                           },
                           {
                               "tag": "ATLI SÜRÜSÜ",
-                              "text": "Tan yeri ağarırken obanın çevresinde karanlık bir atlı sürüsü belirdi. Ateşler yükseldi, davullar çalmaya başladı.",
+                              "text": "Tan yeri ağarırken obanın çevresinde karanlık bir atlı sürüsü belirdi. Ateşler yükseldi, bozkır dört nala sarsıldı.",
                               "mood": "shock",
-                              "prop": "fire_on",
+                              "prop": "riders",
                               "sfx": "fire_pop",
                           },
                           {
                               "tag": "SON DARBE",
-                              "text": "Alpagu mavi alevi kılıcına toplayıp ilk hamleyi yaptı. Bozkırda yankılanan darbe tüm düşman safını sarstı.",
+                              "text": "Alpagu mavi alevi kılıcına toplayıp ilk hamleyi yaptı. Geçitten taşan enerji tüm düşman safını geri püskürttü.",
                               "mood": "determined",
                               "prop": "blue_fire",
                               "sfx": "hit",
@@ -154,8 +154,11 @@ jobs:
                   "izleyiciyi meraklandıran ve yorum/takip çeken 3 bölümlük bir video serisi yaz. "
                   "Her bölümde 4 sahne olsun. Her sahnenin 'text' alanı 2 kısa cümleden oluşsun ve toplam 22-30 kelime olsun "
                   "ki video her bölümde yaklaşık 25-35 saniye sürsün. Doğru Türkçe imla ve noktalama kullan. "
+                  "'prop' değeri yalnızca şu seçeneklerden biri olsun: none, fire_on, blue_fire, sword, portal, riders, lantern. "
+                  "'sfx' değeri yalnızca şu seçeneklerden biri olsun: whoosh, fire_pop, hit. "
+                  "'mood' değeri yalnızca şu seçeneklerden biri olsun: serious, determined, shock, talk. "
                   "Sadece geçerli JSON döndür, başka hiçbir yazı yazma. "
-                  "Format: {\"series_title\":\"...\",\"episodes\":[{\"part\":1,\"title\":\"...\",\"scenes\":[{\"tag\":\"...\",\"text\":\"...\",\"mood\":\"serious|determined|shock|talk\",\"prop\":\"none|fire_on|blue_fire|sword\",\"sfx\":\"whoosh|fire_pop|hit\"}]}]}"
+                  "Format: {\"series_title\":\"...\",\"episodes\":[{\"part\":1,\"title\":\"...\",\"scenes\":[{\"tag\":\"...\",\"text\":\"...\",\"mood\":\"...\",\"prop\":\"...\",\"sfx\":\"...\"}]}]}"
               )
               url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
               payload = {
@@ -290,12 +293,39 @@ jobs:
                   fc2 = (255, 225, 95) if prop == "fire_on" else (215, 250, 255)
                   fx, fy = W // 2, 1275
                   wobble = int(math.sin(t * 14.0) * 20)
+                  draw.ellipse([fx - 130, fy - 185, fx + 130, fy + 65], fill=(fc[0]//4, fc[1]//4, fc[2]//4))
                   draw.polygon([(fx - 95, fy + 45), (fx + wobble, fy - 165), (fx + 95, fy + 45)], fill=fc)
                   draw.polygon([(fx - 48, fy + 45), (fx - wobble//2, fy - 95), (fx + 48, fy + 45)], fill=fc2)
               elif prop == "sword":
                   sx, sy = W // 2 + 240, 890 + int(math.sin(t * 8.0) * 12)
-                  draw.line([sx, sy + 200, sx + 45, sy - 160], fill=(225, 232, 245), width=18)
-                  draw.line([sx - 55, sy + 110, sx + 60, sy + 95], fill=accent, width=16)
+                  draw.line([sx, sy + 200, sx + 45, sy - 160], fill=(225, 232, 245), width=20)
+                  draw.line([sx - 60, sy + 110, sx + 65, sy + 95], fill=accent, width=18)
+              elif prop == "portal":
+                  px, py = W // 2 - 260, 820
+                  pulse = int(math.sin(t * 7.0) * 18)
+                  draw.ellipse([px - 185 - pulse, py - 245 - pulse, px + 185 + pulse, py + 245 + pulse], fill=(24, 65, 110), outline=(85, 215, 255), width=10)
+                  draw.ellipse([px - 130 + pulse//2, py - 180 + pulse//2, px + 130 - pulse//2, py + 180 - pulse//2], fill=(12, 24, 48), outline=(180, 240, 255), width=6)
+                  for k in range(8):
+                      ang = t * 2.2 + k * (math.pi / 4.0)
+                      sx = px + int(math.cos(ang) * 155)
+                      sy = py + int(math.sin(ang) * 205)
+                      draw.ellipse([sx - 8, sy - 8, sx + 8, sy + 8], fill=(220, 250, 255))
+              elif prop == "riders":
+                  base_y = 1160
+                  shift = int((t * 160) % 420) - 210
+                  for idx in range(3):
+                      rx = 220 + idx * 310 + shift
+                      ry = base_y + int(math.sin(t * 12.0 + idx) * 10)
+                      draw.ellipse([rx - 55, ry - 25, rx + 55, ry + 25], fill=(28, 30, 38))
+                      draw.line([rx - 45, ry + 15, rx - 55, ry + 65], fill=(28, 30, 38), width=9)
+                      draw.line([rx + 40, ry + 15, rx + 55, ry + 65], fill=(28, 30, 38), width=9)
+                      draw.ellipse([rx - 18, ry - 68, rx + 18, ry - 22], fill=(42, 36, 34))
+                      draw.line([rx + 15, ry - 45, rx + 35, ry - 135], fill=accent, width=6)
+              elif prop == "lantern":
+                  lx, ly = W // 2 - 250, 740 + int(math.sin(t * 4.5) * 12)
+                  draw.line([lx, ly - 150, lx, ly - 65], fill=(180, 165, 140), width=6)
+                  draw.ellipse([lx - 95, ly - 85, lx + 95, ly + 105], fill=(95, 65, 22))
+                  draw.rounded_rectangle([lx - 52, ly - 65, lx + 52, ly + 75], radius=18, fill=(255, 195, 75), outline=(65, 42, 24), width=6)
 
           PALETTES = [
               ((20, 24, 48), (245, 165, 55)),
